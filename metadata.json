@@ -1,0 +1,6 @@
+{
+  "name": "OrderRadar",
+  "description": "Monitors Shadowfax delivery partner order notifications, filters orders paying ₹100 or more within 12 km total distance, and sends immediate push alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

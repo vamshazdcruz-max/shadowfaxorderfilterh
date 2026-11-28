@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">OrderRadar</string>
+    <string name="notification_listener_service_name">OrderRadar Shadowfax Monitor</string>
+
+    <!-- Navigation -->
+    <string name="nav_radar">Radar</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_rules">Rules</string>
+
+    <!-- Status & Permissions -->
+    <string name="status_armed">Radar Armed</string>
+    <string name="status_paused">Monitoring Paused</string>
+    <string name="status_needs_setup">Setup Required</string>
+    <string name="toggle_monitoring_on">Active</string>
+    <string name="toggle_monitoring_off">Paused</string>
+
+    <string name="permission_card_title">Enable Real-Time Order Monitoring</string>
+    <string name="permission_listener_title">Notification Access</string>
+    <string name="permission_listener_desc">Reads incoming Shadowfax order alerts in real time.</string>
+    <string name="permission_listener_action">Grant Access</string>
+    <string name="permission_listener_granted">Connected</string>
+
+    <string name="permission_post_title">Push Alerts</string>
+    <string name="permission_post_desc">Sends immediate heads-up alerts for matching orders.</string>
+    <string name="permission_post_action">Allow Alerts</string>
+    <string name="permission_post_granted">Allowed</string>
+
+    <!-- Radar & Empty States -->
+    <string name="matched_opportunities_title">Matched Opportunities</string>
+    <string name="empty_radar_title">Scanning for ₹100+ Orders ≤ 12 km</string>
+    <string name="empty_radar_subtitle">Keep the Shadowfax Delivery Partner app logged in. Matching delivery offers will trigger an instant push alert and appear here.</string>
+    <string name="empty_activity_title">No Intercepted Notifications Yet</string>
+    <string name="empty_activity_subtitle">All evaluated Shadowfax order notifications—both matches and filtered-out trips—will be logged here.</string>
+
+    <!-- Actions & Labels -->
+    <string name="action_test_alert">Test Alert</string>
+    <string name="action_open_shadowfax">Open Shadowfax</string>
+    <string name="action_clear_history">Clear Log</string>
+    <string name="action_reset_defaults">Reset ₹100 / 12 km</string>
+    <string name="action_simulate_order">Send Test Order</string>
+    <string name="label_min_payout">Minimum Payout</string>
+    <string name="label_max_distance">Max Total Distance</string>
+    <string name="label_alert_preferences">Push Alert Behavior</string>
+    <string name="label_monitored_packages">Monitored Packages</string>
+    <string name="label_parser_tester">Parser &amp; Alert Diagnostics</string>
+</resources>
